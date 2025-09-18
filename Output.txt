@@ -1,0 +1,69 @@
+
+1. Create
+2. Insert
+3. Replace
+4. Read
+5. Rename
+6. Delete
+7. Exit
+Enter your choice: 1
+Enter file name to create: File
+Enter content to write in the file: Source Code
+File created successfully.
+
+1. Create
+2. Insert
+3. Replace
+4. Read
+5. Rename
+6. Delete
+7. Exit
+Enter your choice: 2
+Enter file name to insert data: Handling
+File not found.
+
+1. Create
+2. Insert
+3. Replace
+4. Read
+5. Rename
+6. Delete
+7. Exit
+Enter your choice: 3
+Enter file name to replace data: source code
+File not found.
+
+1. Create
+2. Insert
+3. Replace
+4. Read
+5. Rename
+6. Delete
+7. Exit
+Enter your choice: 4
+Enter file name to read: File Handling
+File not found.
+
+1. Create
+2. Insert
+3. Replace
+4. Read
+5. Rename
+6. Delete
+7. Exit
+Enter your choice: 6
+Enter file name to delete: Source code
+File not found.
+
+1. Create
+2. Insert
+3. Replace
+4. Read
+5. Rename
+6. Delete
+7. Exit
+Enter your choice: 7
+Exiting the program.
+
+
+** Process exited - Return Code: 0 **
